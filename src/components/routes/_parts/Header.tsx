@@ -7,6 +7,7 @@ export default function Header() {
 			<Link href="/db">DB</Link>
 			<Link href="/stores">Stores</Link>
 			<Link href="/building">Building</Link>
+			<Link href="/form">Form</Link>
 		</nav>
 	)
 }
